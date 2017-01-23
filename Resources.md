@@ -13,5 +13,6 @@
 * https://www.codeproject.com/Articles/1052703/MEAN-Stack-Beginner-Tutorial
 * https://www.codeproject.com/Articles/321741/MongoDB-with-C-NET?msg=4888733#xx4888733xx
 * https://www.codeproject.com/Articles/1087008/Mongo-DB-Tutorial-and-Mapping-of-SQL-and-Mongo-DB
+* https://github.com/dickeyxxx/mean-sample
 
 
