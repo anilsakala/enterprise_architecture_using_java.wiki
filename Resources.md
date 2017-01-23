@@ -9,5 +9,6 @@
 # Mongo DB
 * https://zellwk.com/blog/crud-express-mongodb/
 * https://blog.codecentric.de/files/2012/12/MongoDB-CheatSheet-v1_0.pdf
+* http://stackoverflow.com/questions/5244437/pros-and-cons-of-mongodb
 
 
