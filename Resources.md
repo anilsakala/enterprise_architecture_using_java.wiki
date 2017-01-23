@@ -7,5 +7,7 @@
 * https://www.infoq.com/presentations/jet-microservices-cloud?utm_campaign=rightbar_v2&utm_source=infoq&utm_medium=presentations_link&utm_content=link_text
 
 # Mongo DB
+* https://zellwk.com/blog/crud-express-mongodb/
+* https://blog.codecentric.de/files/2012/12/MongoDB-CheatSheet-v1_0.pdf
 
 
